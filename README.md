@@ -8,6 +8,8 @@ A free, gentle cooperative logic demo: four readers each hold a different clue a
 
 ## Download and print
 
+[Read the printing and play guide](https://app.superset.sh/page/free-christmas-parcel-puzzle-evenmorrow-research-waxh56) — a plain-language page with direct PDF links and the prototype's limits.
+
 - [US Letter PDF](dist/five-parcel-christmas-demo-us-letter.pdf)
 - [A4 PDF](dist/five-parcel-christmas-demo-a4.pdf)
 
