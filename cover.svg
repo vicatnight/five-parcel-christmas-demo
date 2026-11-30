@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+<rect width="1200" height="700" fill="#f8f3e7"/>
+<rect x="0" y="0" width="24" height="700" fill="#244c40"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#244c40">
+<text x="76" y="85" font-size="24" font-weight="700" letter-spacing="3">A FREE COOPERATIVE LOGIC DEMO</text>
+<text x="72" y="182" font-size="68" font-weight="700">The Five-Parcel</text>
+<text x="72" y="263" font-size="68" font-weight="700">Christmas Mix-Up</text>
+<text x="76" y="321" font-size="28">Four readers. Different clues. One shared answer.</text>
+<text x="76" y="539" font-size="30" font-weight="700">4 clue sheets + setup and solution</text>
+<text x="76" y="584" font-size="27">A4 + US Letter PDFs  /  18pt+ type  /  No cutting</text>
+<text x="76" y="654" font-size="23">Evenmorrow  |  AI-created prototype. Not human-playtested.</text>
+</g>
+<g stroke="#244c40" stroke-width="5" fill="#e4c994">
+<rect x="80" y="370" width="150" height="111" rx="8"/><path d="M155 370v111M80 405h150"/>
+<rect x="290" y="370" width="150" height="111" rx="8"/><path d="M365 370v111M290 405h150"/>
+<rect x="500" y="370" width="150" height="111" rx="8"/><path d="M575 370v111M500 405h150"/>
+<rect x="710" y="370" width="150" height="111" rx="8"/><path d="M785 370v111M710 405h150"/>
+<rect x="920" y="370" width="150" height="111" rx="8"/><path d="M995 370v111M920 405h150"/>
+</g>
+<g fill="#f8f3e7" stroke="#244c40" stroke-width="3"><circle cx="155" cy="438" r="21"/><circle cx="365" cy="438" r="21"/><circle cx="575" cy="438" r="21"/><circle cx="785" cy="438" r="21"/><circle cx="995" cy="438" r="21"/></g>
+<g fill="#244c40" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" text-anchor="middle"><text x="155" y="448">?</text><text x="365" y="448">?</text><text x="575" y="448">?</text><text x="785" y="448">?</text><text x="995" y="448">?</text></g>
+</svg>
