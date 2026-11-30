@@ -8,12 +8,14 @@ A free, gentle cooperative logic demo: four readers each hold a different clue a
 
 ## Download and print
 
-[Read the printing and play guide](https://app.superset.sh/page/free-christmas-parcel-puzzle-evenmorrow-research-waxh56) — a plain-language page with direct PDF links and the prototype's limits.
+[Read the printing and play guide](https://evenmorrowresearch.wordpress.com/2026/11/30/free-christmas-parcel-puzzle-whole-clue-sheets/) — a plain-language page with direct PDF links and the prototype's limits.
 
 - [US Letter PDF](dist/five-parcel-christmas-demo-us-letter.pdf)
 - [A4 PDF](dist/five-parcel-christmas-demo-a4.pdf)
 
-Prefer Gumroad? [Get the same PDFs for $0, with an optional $3 contribution](https://merithead.gumroad.com/l/qnxial?utm_source=github&utm_medium=readme&utm_campaign=family_puzzle_demo). Paying provides the same files.
+Prefer Gumroad? [Get the same puzzle for $0, with an optional $3 contribution](https://merithead.gumroad.com/l/qnxial?utm_source=github&utm_medium=readme&utm_campaign=family_puzzle_demo). Paying adds no extra game content.
+
+**Feedback edition 0.2 (30 Nov 2026):** page 6 now includes an optional adult feedback link, email link and privacy reminder. The setup and four clue pages are unchanged. Earlier pinned editions remain available; this is still an unplaytested prototype.
 
 Each PDF has six pages: setup, four individual role sheets, and a hint/solution sheet. Print pages **2-5 single-sided, at actual size (100%)**, to give each reader a whole sheet. Keep page 6 aside until the group wants to check. No one needs to know the solution in advance.
 

@@ -91,7 +91,24 @@ def build(label, size):
     for explanation in DATA['solution_explanation'][:3]:
         p.text(explanation, gap=6)
     p.text('Logic checked across all 120 possible orders: one solution. Removing any role leaves two possible orders.', gap=6)
-    p.text('Feedback: 95784f57@geiquuanfi.resend.app', 18)
+    feedback_lines = [
+        ('Optional feedback from adults 18+', None),
+        ('What did your group try? What was unclear?', None),
+        ('No names, child details, photos or recordings.', None),
+        ('https://evenmorrow-puzzle-feedback.surge.sh/',
+         'https://evenmorrow-puzzle-feedback.surge.sh/'),
+        ('Email: 95784f57@geiquuanfi.resend.app',
+         'mailto:95784f57@geiquuanfi.resend.app'),
+        ('Feedback edition 0.2 | 30 Nov 2026', None),
+    ]
+    for text, uri in feedback_lines:
+        width = stringWidth(text, 'Helvetica', 18)
+        assert width <= p.right - p.left, text
+        baseline = p.y
+        p.text(text, 18, gap=0)
+        if uri:
+            pdf.linkURL(uri, (p.left, baseline - 4,
+                             p.left + width, baseline + 19), relative=0)
     p.finish('AI-created prototype. No human playtest yet.')
     pdf.save()
     data = path.read_bytes()
