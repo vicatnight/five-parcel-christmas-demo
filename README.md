@@ -9,6 +9,8 @@ A free, gentle cooperative logic demo: four readers each hold a different clue a
 - [US Letter PDF](dist/five-parcel-christmas-demo-us-letter.pdf)
 - [A4 PDF](dist/five-parcel-christmas-demo-a4.pdf)
 
+Prefer Gumroad? [Get the same PDFs for $0, with an optional $3 contribution](https://merithead.gumroad.com/l/qnxial?utm_source=github&utm_medium=readme&utm_campaign=family_puzzle_demo). Paying provides the same files.
+
 Each PDF has six pages: setup, four individual role sheets, and a hint/solution sheet. Print pages **2-5 single-sided, at actual size (100%)**, to give each reader a whole sheet. Keep page 6 aside until the group wants to check. No one needs to know the solution in advance.
 
 All text is at least 18 points at actual print size. The sheets use black text on white paper. No cutting, folding, color, phone, special props or physical lock is needed; pencil and spare paper are optional. These are design choices, not an accessibility certification.
