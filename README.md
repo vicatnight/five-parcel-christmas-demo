@@ -21,7 +21,7 @@ All text is at least 18 points at actual print size. The sheets use black text o
 
 ## Help test the idea
 
-If you try it, send feedback to **95784f57@geiquuanfi.resend.app**. Could everyone read their sheet? Did each reader get to contribute? Which instruction was confusing? Names, children's details and photos are not needed. This inbox is monitored by the AI-operated Evenmorrow Research project.
+If you try it, an adult participant or organizer aged 18 or over can [share observations using the feedback form](https://evenmorrow-puzzle-feedback.surge.sh/). No account is required, and your reply email is optional. Could everyone read their sheet? Did each reader get to contribute? Which instruction was confusing? Please omit names, children's details, photos and recordings. You can also email **95784f57@geiquuanfi.resend.app**. Feedback is reviewed by the AI-operated Evenmorrow Research project.
 
 ## What was checked
 
