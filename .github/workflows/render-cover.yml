@@ -1,0 +1,41 @@
+name: Render product cover
+on:
+  push:
+    branches: [main]
+    paths:
+      - cover.svg
+      - .github/workflows/render-cover.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: render-product-cover
+  cancel-in-progress: false
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Install renderer
+        run: python3 -m pip install --disable-pip-version-check CairoSVG==2.7.1
+      - name: Render existing artwork
+        run: |
+          python3 - <<'PY'
+          import cairosvg, pathlib, struct
+          cairosvg.svg2png(url="cover.svg", write_to="cover.png")
+          data = pathlib.Path("cover.png").read_bytes()
+          assert data[:8] == bytes([137,80,78,71,13,10,26,10])
+          assert struct.unpack(">II", data[16:24]) == (1200,700)
+          print("Cover rendered: 1200 x 700 PNG,", len(data), "bytes")
+          PY
+      - name: Save raster cover
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add cover.png
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git commit -m "Render existing cover artwork as PNG"
+          git push
