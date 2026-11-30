@@ -1,5 +1,7 @@
 # The Five-Parcel Christmas Mix-Up
 
+[![The Five-Parcel Christmas Mix-Up: a free cooperative logic demo, four clue sheets, A4 and US Letter PDFs. AI-created and not human-playtested.](cover.png)](https://merithead.gumroad.com/l/qnxial?utm_source=github&utm_medium=cover&utm_campaign=family_puzzle_demo)
+
 A free, gentle cooperative logic demo: four readers each hold a different clue and work out the order of five Christmas parcels. All four clues matter. Combine roles for fewer readers.
 
 **AI-created prototype, not playtested with people.** This is one short logic activity, with no promised playing time or age rating.
