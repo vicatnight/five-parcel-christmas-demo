@@ -1,0 +1,96 @@
+{
+  "source_sha256": "ca0a8da1e912acfe16c0267e10eb5f9d40d81567e46d0fd1f6d0bbfef84b10e7",
+  "permutations_checked": 120,
+  "all_clues_solution_count": 1,
+  "solution": [
+    "Bell",
+    "Acorn",
+    "Mittens",
+    "Lantern",
+    "Teapot"
+  ],
+  "code": "25836",
+  "leave_one_role_out": [
+    {
+      "omitted_role": "A",
+      "solution_count": 2,
+      "solutions": [
+        [
+          "Bell",
+          "Acorn",
+          "Mittens",
+          "Lantern",
+          "Teapot"
+        ],
+        [
+          "Mittens",
+          "Lantern",
+          "Teapot",
+          "Bell",
+          "Acorn"
+        ]
+      ]
+    },
+    {
+      "omitted_role": "B",
+      "solution_count": 2,
+      "solutions": [
+        [
+          "Bell",
+          "Acorn",
+          "Mittens",
+          "Lantern",
+          "Teapot"
+        ],
+        [
+          "Bell",
+          "Mittens",
+          "Lantern",
+          "Teapot",
+          "Acorn"
+        ]
+      ]
+    },
+    {
+      "omitted_role": "C",
+      "solution_count": 2,
+      "solutions": [
+        [
+          "Bell",
+          "Acorn",
+          "Lantern",
+          "Teapot",
+          "Mittens"
+        ],
+        [
+          "Bell",
+          "Acorn",
+          "Mittens",
+          "Lantern",
+          "Teapot"
+        ]
+      ]
+    },
+    {
+      "omitted_role": "D",
+      "solution_count": 2,
+      "solutions": [
+        [
+          "Bell",
+          "Acorn",
+          "Mittens",
+          "Lantern",
+          "Teapot"
+        ],
+        [
+          "Bell",
+          "Acorn",
+          "Teapot",
+          "Mittens",
+          "Lantern"
+        ]
+      ]
+    }
+  ],
+  "limits": "Exhaustive permutation verification of encoded rules only. AI-created and not playtested with people; no print-layout, reading-level, accessibility, enjoyment or duration validation."
+}

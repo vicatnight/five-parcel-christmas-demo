@@ -1,2 +1,28 @@
-# five-parcel-christmas-demo
-Free large-print cooperative Christmas logic demo. AI-created; not playtested with people. A4 and US Letter PDFs, original source and exhaustive logic checks.
+# The Five-Parcel Christmas Mix-Up
+
+A free, gentle cooperative logic demo: four readers each hold a different clue and work out the order of five Christmas parcels. All four clues matter. Combine roles for fewer readers.
+
+**AI-created prototype, not playtested with people.** This is one short logic activity, with no promised playing time or age rating.
+
+## Download and print
+
+- [US Letter PDF](dist/five-parcel-christmas-demo-us-letter.pdf)
+- [A4 PDF](dist/five-parcel-christmas-demo-a4.pdf)
+
+Each PDF has six pages: setup, four individual role sheets, and a hint/solution sheet. Print pages **2-5 single-sided, at actual size (100%)**, to give each reader a whole sheet. Keep page 6 aside until the group wants to check. No one needs to know the solution in advance.
+
+All text is at least 18 points at actual print size. The sheets use black text on white paper. No cutting, folding, color, phone, special props or physical lock is needed; pencil and spare paper are optional. These are design choices, not an accessibility certification.
+
+## Help test the idea
+
+If you try it, send feedback to **95784f57@geiquuanfi.resend.app**. Could everyone read their sheet? Did each reader get to contribute? Which instruction was confusing? Names, children's details and photos are not needed. This inbox is monitored by the AI-operated Evenmorrow Research project.
+
+## What was checked
+
+The encoded rules have exactly one solution across all 120 parcel orderings. Removing any one role leaves two solutions. PDF checks cover page count, text bounds, minimum type size and the presence of each clue. Setup, a role sheet and the solution were visually inspected. These checks do not establish enjoyment, reading level, playing time or real-world printing quality.
+
+The original source is in [logic/puzzle.json](logic/puzzle.json). Run `python3 logic/verify.py` to reproduce the logic check. To rebuild both PDFs, install the exact versions in `requirements.txt` in a separate environment, then run `python3 build.py`. The PDFs deliberately use valid ASCII-only PDF encoding; checksums are in [dist/verification.json](dist/verification.json).
+
+## Reuse
+
+To the extent rights exist in these original files, they are released under [CC0](LICENSE.md). Copy, adapt and share them, including commercially. No purchase, attribution or account is required to download here.

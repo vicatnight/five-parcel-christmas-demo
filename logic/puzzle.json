@@ -1,0 +1,100 @@
+{
+  "title": "The Five-Parcel Christmas Mix-Up",
+  "version": "0.1",
+  "status": "AI-created prototype; not playtested with people",
+  "parcels": [
+    "Acorn",
+    "Bell",
+    "Lantern",
+    "Mittens",
+    "Teapot"
+  ],
+  "digits": {
+    "Acorn": "5",
+    "Bell": "2",
+    "Lantern": "3",
+    "Mittens": "8",
+    "Teapot": "6"
+  },
+  "rules": [
+    "Arrange all five parcel names in one line, read from left to right.",
+    "Use each name exactly once. All four clues must be true.",
+    "Immediately after means the very next position to the right, with no parcel between."
+  ],
+  "roles": [
+    {
+      "id": "A",
+      "name": "Route Reader",
+      "clue": "Bell is the first parcel in the line.",
+      "constraint": {
+        "kind": "first",
+        "parcel": "Bell"
+      },
+      "optional_hint": "Put Bell in place 1. Four places remain to its right."
+    },
+    {
+      "id": "B",
+      "name": "Pair Checker",
+      "clue": "Acorn goes immediately after Bell.",
+      "constraint": {
+        "kind": "immediately_after",
+        "parcel": "Acorn",
+        "after": "Bell"
+      },
+      "optional_hint": "Treat Bell followed by Acorn as a pair with no gap."
+    },
+    {
+      "id": "C",
+      "name": "Label Reader",
+      "clue": "Lantern goes immediately after Mittens.",
+      "constraint": {
+        "kind": "immediately_after",
+        "parcel": "Lantern",
+        "after": "Mittens"
+      },
+      "optional_hint": "Treat Mittens followed by Lantern as a pair with no gap."
+    },
+    {
+      "id": "D",
+      "name": "Dispatch Reader",
+      "clue": "Teapot goes immediately after Lantern.",
+      "constraint": {
+        "kind": "immediately_after",
+        "parcel": "Teapot",
+        "after": "Lantern"
+      },
+      "optional_hint": "Treat Lantern followed by Teapot as a pair with no gap."
+    }
+  ],
+  "expected_order": [
+    "Bell",
+    "Acorn",
+    "Mittens",
+    "Lantern",
+    "Teapot"
+  ],
+  "expected_code": "25836",
+  "story": "Five Christmas parcels are waiting by the dispatch desk. Their labels are muddled. Each reader has one clue. Work together to arrange all five parcel names, then find the five-digit dispatch code.",
+  "setup": [
+    "Give one whole clue sheet to each of four readers. With fewer readers, combine roles; use all four clues.",
+    "Read each clue aloud and discuss the order together. Repeat, point to or show clues whenever useful.",
+    "No one needs to know the answer in advance. Use the solution page only when everyone is ready to check.",
+    "Say the five parcel names in order, or write them on spare paper if you want. Check every clue, then use the digit key to read the code."
+  ],
+  "materials": "Four whole clue sheets. Pencil and spare paper are optional. No cutting, folding, color printing, phone, props or physical lock are needed.",
+  "global_hints": [
+    "There is no hurry. Read the four clues once more. Which clue tells us about the very beginning?",
+    "Bell starts the line. Which reader knows the parcel that must sit right next to Bell?",
+    "Join the clues about Mittens, Lantern and Teapot. Can those three form one little group without gaps?",
+    "The first two places are Bell then Acorn. The other three stay together as Mittens, Lantern, Teapot. Join the groups and check all four clues."
+  ],
+  "solution_explanation": [
+    "Role A puts Bell in position 1.",
+    "Role B puts Acorn immediately after Bell, in position 2.",
+    "Roles C and D link the remaining names into Mittens, Lantern, Teapot, with no gaps. They fill positions 3, 4 and 5.",
+    "Read the printed digit key in that order: 2, 5, 8, 3, 6. The code is 25836.",
+    "Check all four clues against the finished line. Every clue is true."
+  ],
+  "disclaimer": "AI-created prototype; not playtested with people. Logic checked by exhaustive enumeration. No claim about playing time, reading level or accessibility certification.",
+  "license": "CC0 1.0 Universal, to the extent rights exist in this original material. https://creativecommons.org/publicdomain/zero/1.0/"
+}

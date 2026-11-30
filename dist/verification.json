@@ -1,0 +1,20 @@
+[
+  {
+    "file": "five-parcel-christmas-demo-us-letter.pdf",
+    "bytes": 7519,
+    "sha256": "8b4263dee94f623d99a78d4902065414d326e5a98394adb2948ea5242e108ced",
+    "pages": 6,
+    "minimum_font_pt": 18.0,
+    "ascii_only": true,
+    "text_bounds_checked": true
+  },
+  {
+    "file": "five-parcel-christmas-demo-a4.pdf",
+    "bytes": 7667,
+    "sha256": "2c2a9fc131e6320814a45e66c27fe8d36f20791f34e64a35e27399c7e34df629",
+    "pages": 6,
+    "minimum_font_pt": 18.0,
+    "ascii_only": true,
+    "text_bounds_checked": true
+  }
+]

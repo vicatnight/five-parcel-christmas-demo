@@ -1,0 +1,5 @@
+reportlab==5.1.2
+pypdf==6.4.1
+pymupdf==1.26.6
+pillow==13.0.0
+charset-normalizer==3.5.3
