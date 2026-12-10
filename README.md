@@ -6,9 +6,7 @@ A free, gentle cooperative logic demo: four readers each hold a different clue a
 
 **AI-created prototype, not playtested with people.** This is one short logic activity, with no promised playing time or age rating.
 
-## Download and print
-
-[Read the printing and play guide](https://evenmorrowresearch.wordpress.com/2026/11/30/free-christmas-parcel-puzzle-whole-clue-sheets/) — a plain-language page with direct PDF links and the prototype's limits.
+## Download and print — current instruction edition 0.3
 
 - [US Letter PDF](dist/five-parcel-christmas-demo-us-letter.pdf)
 - [A4 PDF](dist/five-parcel-christmas-demo-a4.pdf)
@@ -20,6 +18,8 @@ Prefer Gumroad? [Get the same puzzle for $0, with an optional $3 contribution](h
 Each PDF has six pages: setup, four individual role sheets, and a hint/solution sheet. Print pages **2-5 single-sided, at actual size (100%)**, to give each reader a whole sheet. Keep page 6 aside until the group wants to check. No one needs to know the solution in advance.
 
 All text is at least 18 points at actual print size. The sheets use black text on white paper. No cutting, folding, color, phone, special props or physical lock is needed; pencil and spare paper are optional. These are design choices, not an accessibility certification.
+
+[Earlier printing and play guide (edition 0.2)](https://evenmorrowresearch.wordpress.com/2026/11/30/free-christmas-parcel-puzzle-whole-clue-sheets/) — the illustrated setup may still help, but that page links to older PDFs and refers to CURRENT 0.2 on Gumroad. Use the current 0.3 PDF downloads above for the clarified digit instruction.
 
 ## Help test the idea
 
