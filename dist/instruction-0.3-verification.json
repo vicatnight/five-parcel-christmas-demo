@@ -1,0 +1,28 @@
+[
+  {
+    "format": "a4",
+    "pages": 6,
+    "corrected_instruction_present": true,
+    "clue_pages_pixel_identical": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "answer": "25836",
+    "feedback_links": 2
+  },
+  {
+    "format": "us-letter",
+    "pages": 6,
+    "corrected_instruction_present": true,
+    "clue_pages_pixel_identical": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "answer": "25836",
+    "feedback_links": 2
+  }
+]

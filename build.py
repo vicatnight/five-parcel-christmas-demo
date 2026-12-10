@@ -59,7 +59,7 @@ def build(label, size):
     p.text(DATA['story'])
     p.text('1. Print pages 2-5 single-sided at actual size (100%). Give one whole sheet to each of four readers. With fewer readers, combine roles.')
     p.text('2. Share all four clues. Arrange every parcel name once in a line from left to right. All clues must be true.')
-    p.text('3. Use any sheet\'s digit key to read the dispatch code. Check page 6 together when ready. No one needs to know the answer first.')
+    p.text('3. Use any sheet\'s digit key to replace each parcel name in your solved line with its digit, reading left to right. Check page 6 together when ready. No one needs to know the answer first.')
     p.text('No cutting, color, phone, props or lock. Pencil and spare paper are optional.')
     p.finish('AI-created prototype. No human playtest yet.')
     for number, role in enumerate(DATA['roles'], start=2):
@@ -99,7 +99,7 @@ def build(label, size):
          'https://evenmorrow-puzzle-feedback.surge.sh/'),
         ('Email: 95784f57@geiquuanfi.resend.app',
          'mailto:95784f57@geiquuanfi.resend.app'),
-        ('Feedback edition 0.2 | 30 Nov 2026', None),
+        ('Instruction edition 0.3 | 10 Dec 2026', None),
     ]
     for text, uri in feedback_lines:
         width = stringWidth(text, 'Helvetica', 18)

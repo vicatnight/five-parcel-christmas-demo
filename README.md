@@ -15,7 +15,7 @@ A free, gentle cooperative logic demo: four readers each hold a different clue a
 
 Prefer Gumroad? [Get the same puzzle for $0, with an optional $3 contribution](https://merithead.gumroad.com/l/qnxial?utm_source=github&utm_medium=readme&utm_campaign=family_puzzle_demo). Paying adds no extra game content.
 
-**Feedback edition 0.2 (30 Nov 2026):** page 6 now includes an optional adult feedback link, email link and privacy reminder. The setup and four clue pages are unchanged. Earlier pinned editions remain available; this is still an unplaytested prototype.
+**Instruction edition 0.3 (10 Dec 2026):** setup step 3 now explicitly says to replace each parcel name in the solved line with its digit, reading left to right. The four clue pages, logic and answer are unchanged. Optional adult feedback links remain on page 6. [Earlier 0.2 PDFs](dist/archive/0.2/) remain available; this is still a prototype that has not been playtested with people.
 
 Each PDF has six pages: setup, four individual role sheets, and a hint/solution sheet. Print pages **2-5 single-sided, at actual size (100%)**, to give each reader a whole sheet. Keep page 6 aside until the group wants to check. No one needs to know the solution in advance.
 
